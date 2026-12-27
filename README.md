@@ -42,3 +42,4 @@ Bana hai: sada HTML, CSS aur JavaScript (React nahi).
 - 27 Dec 2026: 18 numbered zones, named pitch areas (Areas tool), pitch map apne aap, lambi player tracking, styles sab drawings par, tactics board, 3D view, session planner.
 - 27 Dec 2026: Map pitch mein teen tareeke: Easy (kheencho aur chhodo), Draw lines (line trace karo), 4 points.
 - 27 Dec 2026: Live tab, screen share, live pitch par players.
+- 27 Dec 2026: neeche daayin kona khaali rakha, taaki Netlify ka badge buttons ko na dhake.
