@@ -44,3 +44,4 @@ Bana hai: sada HTML, CSS aur JavaScript (React nahi).
 - 27 Dec 2026: Live tab, screen share, live pitch par players.
 - 27 Dec 2026: neeche daayin kona khaali rakha, taaki Netlify ka badge buttons ko na dhake.
 - 28 Dec 2026: text ghumana, 3D aur khada text, 5 naye fonts, Space tool (do lines ke beech metre).
+- 28 Dec 2026: Glow style (default): chamakti lines, halo rings, gol kone, Closed loop, Mark tool (marking line).
