@@ -18,6 +18,7 @@ Saari files ek hi folder mein rakho. Doosre computer par poora folder copy karo.
 
 ## Teen hisse
 - **Video**: clip par drawing, tracking, zones, areas, voice, export.
+- **Live**: match ka link kholo, wapas aao, Share screen dabao aur match wala tab chuno. Last 10/20/30 s se pichhla hissa drawing ke liye khulta hai.
 - **Board and 3D**: tactics board. Add step dabao, players khisko, Play. View se 3D ya player ki aankh se dekho. Export MP4.
 - **Session**: training plan. Print or PDF se kagaz ya PDF.
 
@@ -28,6 +29,7 @@ Saari files ek hi folder mein rakho. Doosre computer par poora folder copy karo.
 - `maths.js` : player tracking, camera follow, pitch map
 - `sources.js` : clip kholna aur sample clip
 - `board.js` : tactics board aur session planner
+- `live.js` : live match (screen share)
 - `scene3d.js` : 3D match view
 - `three.js` : 3D library (MIT)
 - `mediabunny.js` : MP4 padhne aur likhne ki library (MPL 2.0)
@@ -39,3 +41,4 @@ Bana hai: sada HTML, CSS aur JavaScript (React nahi).
 - 27 Dec 2026: naya design (graphite edit desk), chhoti screen par buttons katna band, awaaz record karke video mein mix.
 - 27 Dec 2026: 18 numbered zones, named pitch areas (Areas tool), pitch map apne aap, lambi player tracking, styles sab drawings par, tactics board, 3D view, session planner.
 - 27 Dec 2026: Map pitch mein teen tareeke: Easy (kheencho aur chhodo), Draw lines (line trace karo), 4 points.
+- 27 Dec 2026: Live tab, screen share, live pitch par players.
