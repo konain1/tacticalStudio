@@ -43,3 +43,4 @@ Bana hai: sada HTML, CSS aur JavaScript (React nahi).
 - 27 Dec 2026: Map pitch mein teen tareeke: Easy (kheencho aur chhodo), Draw lines (line trace karo), 4 points.
 - 27 Dec 2026: Live tab, screen share, live pitch par players.
 - 27 Dec 2026: neeche daayin kona khaali rakha, taaki Netlify ka badge buttons ko na dhake.
+- 28 Dec 2026: text ghumana, 3D aur khada text, 5 naye fonts, Space tool (do lines ke beech metre).
